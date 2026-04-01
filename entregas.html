@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Entregas</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="topbar">
+      <img src="assets/imagens/unifeso.png" alt="UNIFESO" class="logo" />
+
+      <div class="titulo">
+        <h1>Sistema MVP</h1>
+        <span>Gestão de Projetos ADS</span>
+      </div>
+
+      <div class="user-area">
+        <div id="dataHora"></div>
+      </div>
+    </header>
+
+    <main class="painel-container">
+  <h2>Registro de Entregas e Apresentações</h2>
+
+  <!-- EQUIPE -->
+  <label>Equipe:</label>
+  <select id="equipeSelect" onchange="carregarAlunosEquipe()"></select>
+
+  <!-- DESCRIÇÃO -->
+  <input type="text" id="descricao" placeholder="Descrição da apresentação" />
+
+  <!-- DATA -->
+  <input type="date" id="data" />
+
+  <!-- GRID DE ALUNOS -->
+  <h3>Notas por aluno</h3>
+  <table id="tabelaAlunos">
+    <thead>
+      <tr>
+        <th>Aluno</th>
+        <th>Nota</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <!-- COMENTÁRIO -->
+  <textarea id="comentario" placeholder="Comentário geral"></textarea>
+
+  <button onclick="salvarEntrega()">Salvar</button>
+  <button class="secundario" onclick="limparEntregas()">Limpar</button>
+  <button class="secundario" onclick="location.href='index.html'">⬅ Voltar</button>
+
+  <ul id="listaEntregas"></ul>
+</main>
+
+    <footer class="footer">
+      <p>© 2026 - Sistema MVP ADS | UNIFESO</p>
+    </footer>
+
+    <script>
+      function atualizarRelogio() {
+        const agora = new Date();
+        document.getElementById("dataHora").innerText = agora.toLocaleString();
+      }
+      setInterval(atualizarRelogio, 1000);
+    </script>
+
+    <script src="js/api.js"></script>
+    <script src="js/entregas.js"></script>
+  </body>
+</html>

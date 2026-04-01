@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema MVP ADS</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+
+    <header class="topbar">
+      <img src="assets/imagens/unifeso.png" alt="UNIFESO" class="logo" />
+
+      <div class="titulo">
+        <h1>Sistema MVP</h1>
+        <span>Gestão de Projetos ADS</span>
+      </div>
+
+      <div class="user-area">
+        <div id="dataHora"></div>
+      </div>
+    </header>
+
+    <!-- DASHBOARD -->
+
+    <main class="dashboard">
+      <div class="card" onclick="location.href='alunos.html'">
+        <img src="assets/imagens/alunos.png" />
+        <span>Alunos</span>
+      </div>
+
+      <div class="card" onclick="location.href='equipe.html'">
+        <img src="assets/imagens/equipes.png" />
+        <span>Equipes</span>
+      </div>
+
+      <div class="card" onclick="location.href='projetos.html'">
+        <img src="assets/imagens/projetos.png" />
+        <span>Projetos MVP</span>
+      </div>
+
+      <div class="card" onclick="location.href='entregas.html'">
+        <img src="assets/imagens/entregas.png" />
+        <span>Apresentações e Entrega</span>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>Sistema MVP ADS - UNIFESO</p>
+    </footer>
+
+    <script>
+      function atualizarRelogio() {
+        const agora = new Date();
+        document.getElementById("dataHora").innerText = agora.toLocaleString();
+      }
+      setInterval(atualizarRelogio, 1000);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "id": 1,
+  "codigo": "EQ001",
+  "nome": "Equipe Alpha",
+  "alunos": [1, 2, 3, 4]
+}

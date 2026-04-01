@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Equipes</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+  <img src="assets/unifeso.png" class="logo">
+  <div class="titulo">
+    <h1>Equipes</h1>
+    <span>Gestão de Equipes MVP</span>
+  </div>
+</header>
+
+<main class="painel-container">
+
+  <h2>Cadastro de Equipe</h2>
+
+  <input type="text" id="codigo" placeholder="Código da equipe">
+  <input type="text" id="nomeEquipe" placeholder="Nome da equipe">
+
+  <label>Selecionar Alunos:</label>
+  <select id="alunosSelect" multiple></select>
+
+  <button onclick="salvarEquipe()">Salvar</button>
+  <button class="secundario" onclick="limparEquipes()">Limpar</button>
+  <button class="secundario" onclick="location.href='index.html'">⬅ Voltar</button>
+
+  <ul id="listaEquipes"></ul>
+
+</main>
+
+<footer class="footer">
+  <p>Sistema MVP ADS</p>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/equipe.js"></script>
+
+</body>
+</html>
